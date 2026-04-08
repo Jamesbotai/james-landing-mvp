@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>James Bot — Seu assistente pessoal com execução real</title>
+    <meta
+      name="description"
+      content="James Bot é um assistente pessoal com memória, contexto e capacidade de execução para integrar sua vida pessoal e profissional."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid"></div>
+
+    <header class="topbar container">
+      <div class="brand">
+        <div class="brand-mark">J</div>
+        <div>
+          <strong>James Bot</strong>
+          <span>assistente pessoal com execução real</span>
+        </div>
+      </div>
+
+      <nav class="topbar-actions">
+        <a href="#beneficios" class="ghost-button">Benefícios</a>
+        <a href="#cta" class="primary-button small">Quero testar</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero-copy">
+          <div class="pill">Web access MVP · HubApp</div>
+          <h1>
+            Um assistente que não só responde.
+            <span>Ele organiza, lembra e executa com você.</span>
+          </h1>
+          <p>
+            O James Bot conecta sua rotina pessoal e profissional em uma única experiência.
+            Ele entende contexto, acompanha decisões, ajuda na execução e fica disponível via web e chat.
+          </p>
+
+          <div class="hero-actions" id="cta">
+            <a href="#form" class="primary-button">Quero acesso ao James</a>
+            <a href="#demo" class="secondary-button">Ver como funciona</a>
+          </div>
+
+          <div class="stats">
+            <div class="stat-card">
+              <strong>Memória</strong>
+              <span>continuidade entre conversas e tarefas</span>
+            </div>
+            <div class="stat-card">
+              <strong>Execução</strong>
+              <span>menos conversa vazia, mais ação</span>
+            </div>
+            <div class="stat-card">
+              <strong>Web + chat</strong>
+              <span>acesse do jeito mais natural para você</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-panel" id="demo">
+          <div class="window">
+            <div class="window-header">
+              <div class="dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="window-title">James Bot</div>
+            </div>
+
+            <div class="chat-demo">
+              <div class="bubble user">
+                James, organiza meu dia, prioriza o que é urgente e me diga o próximo passo do projeto.
+              </div>
+              <div class="bubble bot">
+                Entendido. Vou separar urgente, importante e operacional. Depois disso, já deixo o plano de ação pronto para execução.
+              </div>
+            </div>
+
+            <div class="feature-list">
+              <div class="feature-item">
+                <h3>Memória e contexto</h3>
+                <p>James lembra decisões, preferências e tarefas em andamento.</p>
+              </div>
+              <div class="feature-item">
+                <h3>Execução operacional</h3>
+                <p>Ajuda a transformar intenção em ação prática.</p>
+              </div>
+              <div class="feature-item">
+                <h3>Controle seu</h3>
+                <p>Você continua no comando, com clareza sobre o que será feito.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="benefits container" id="beneficios">
+        <div class="section-heading">
+          <span>Por que James</span>
+          <h2>Feito para quem precisa de um assistente útil de verdade</h2>
+          <p>
+            James não é só um chatbot bonito. Ele foi pensado para acompanhar rotina, contexto e execução.
+          </p>
+        </div>
+
+        <div class="benefit-grid">
+          <article class="benefit-card">
+            <h3>Integra vida e trabalho</h3>
+            <p>Um único assistente para compromissos, decisões, follow-ups e demandas operacionais.</p>
+          </article>
+          <article class="benefit-card">
+            <h3>Menos fricção</h3>
+            <p>Você fala com linguagem natural e James ajuda a organizar e agir.</p>
+          </article>
+          <article class="benefit-card">
+            <h3>Mais continuidade</h3>
+            <p>O contexto não se perde a cada nova conversa.</p>
+          </article>
+          <article class="benefit-card">
+            <h3>Acesso web</h3>
+            <p>Uma experiência limpa para apresentar o produto e iniciar onboarding.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="offer container">
+        <div class="offer-panel">
+          <div>
+            <span class="section-tag">Posicionamento</span>
+            <h2>James Bot para pessoas que querem clareza, contexto e execução.</h2>
+            <p>
+              Ideal para executivos, founders e profissionais que precisam de um assistente pessoal confiável,
+              direto e operacional.
+            </p>
+          </div>
+
+          <form class="lead-form" id="form">
+            <label>
+              Nome
+              <input type="text" placeholder="Seu nome" />
+            </label>
+            <label>
+              E-mail
+              <input type="email" placeholder="voce@empresa.com" />
+            </label>
+            <label>
+              Objetivo
+              <select>
+                <option>Quero testar o James</option>
+                <option>Quero usar no trabalho</option>
+                <option>Quero usar na vida pessoal</option>
+                <option>Quero entender a proposta</option>
+              </select>
+            </label>
+            <button type="button" class="primary-button full">Entrar na lista / pedir acesso</button>
+            <small>MVP isolado em HTML para validação visual e comercial.</small>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
